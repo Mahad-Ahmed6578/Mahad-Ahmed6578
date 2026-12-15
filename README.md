@@ -17,7 +17,7 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| 🏆 **[ZARKHAIZ](https://github.com/Mahad-Ahmed6578/My-AI-Projects/tree/main/ZARKHAIZ)** | Smart irrigation: a custom JK-GAT Seq2Seq network forecasts water demand and an IoT edge scheduler runs the valves. **1st of 40+ final-year projects**, deployed at Karachi University's agricultural field, **11.1% less water**. | PyTorch, LSTM, GNN, FastAPI, MQTT, ESP32, Supabase |
+| 🏆 **[ZARKHAIZ](https://github.com/Mahad-Ahmed6578/My-AI-Projects/tree/main/ZARKHAIZ)** | Smart irrigation: a custom graph-based deep learning model forecasts water demand and an IoT edge scheduler runs the valves. **1st of 40+ final-year projects**, deployed at Karachi University's agricultural field, **11.1% less water**. | PyTorch, LSTM, GNN, FastAPI, MQTT, ESP32, Supabase |
 | **[DocuMind AI](https://github.com/Mahad-Ahmed6578/documind-ai)** · [live](https://documind-ai-fawn.vercel.app/) | Full-stack RAG platform: chat with PDF, DOCX, TXT and Markdown files and get answers that cite their sources. | Next.js, Pinecone, Supabase, OpenRouter, Gemini |
 | **[Atlas AI](https://github.com/Mahad-Ahmed6578/My-AI-Projects/tree/main/Atlas%20AI)** | Autonomous agent on LangGraph + ReAct with 4 tools (web search, files, sandboxed Python, SQLite memory) and automatic LLM fallback. 129 test cases. | LangGraph, FastAPI, Pydantic, SQLite |
 | **[Quantum Simulation Pipeline](https://github.com/Mahad-Ahmed6578/My-AI-Projects/tree/main/Quantum%20Simulation%20Pipeline)** | Yale Peaked Hackathon: routes OpenQASM circuits to the best solver and simulates up to 60 qubits with Matrix Product States. | Qiskit Aer, Quimb, PyZX, PyTorch |
