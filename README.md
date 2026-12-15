@@ -32,7 +32,7 @@ Also: an n8n grocery agent on Gemini with function calling, a streaming feature-
 ### Experience and education
 
 - **AI Intern, Arcana Info** (Aug to Oct 2024): built an IBM Watsonx Assistant chatbot and Python data pipelines (Pandas, NumPy)
-- **B.S. Computer Science**, Dawood University of Engineering & Technology, 2026 · CGPA 3.71 / 4.0
+- **B.S. Computer Science**, Dawood University of Engineering & Technology
 
 ### Certifications
 
